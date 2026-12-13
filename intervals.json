@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:19:49.053379",
+  "generated_at": "2026-12-13T19:09:54.498376",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -1844,6 +1844,54 @@
           "avg_hr": 137,
           "max_hr": 139,
           "zone": 2
+        }
+      ]
+    },
+    {
+      "activity_id": "i222266479",
+      "date": "2026-12-13",
+      "type": "Ride",
+      "name": "Los Angeles County Road Cycling",
+      "interval_summary": [
+        "1x 19s 437w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2262,
+          "avg_power": 174,
+          "max_power": 479,
+          "avg_hr": 125,
+          "max_hr": 145,
+          "avg_cadence": 75.03924,
+          "zone": 2,
+          "training_load": 33.068314,
+          "decoupling": 11.910486
+        },
+        {
+          "type": "WORK",
+          "label": "19s@437w67rpm",
+          "duration_secs": 19,
+          "avg_power": 437,
+          "max_power": 512,
+          "avg_hr": 124,
+          "max_hr": 133,
+          "avg_cadence": 67.052635,
+          "zone": 7,
+          "training_load": 0.38386297,
+          "decoupling": 21.733553
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3508,
+          "avg_power": 171,
+          "max_power": 546,
+          "avg_hr": 124,
+          "max_hr": 145,
+          "avg_cadence": 71.57809,
+          "zone": 2,
+          "training_load": 53.853977,
+          "decoupling": -2.8049138
         }
       ]
     }
