@@ -1,31 +1,10 @@
 {
-  "generated_at": "2026-12-14T13:29:25.979430",
+  "generated_at": "2026-12-15T01:10:54.243728",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i216738186",
-      "date": "2026-11-30",
-      "type": "VirtualRide",
-      "name": "Zwift - Active Recovery",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1833,
-          "avg_power": 139,
-          "max_power": 179,
-          "avg_hr": 112,
-          "max_hr": 118,
-          "avg_cadence": 79.701584,
-          "zone": 1,
-          "training_load": 14.406863,
-          "decoupling": -3.07308
-        }
-      ]
-    },
     {
       "activity_id": "i217164747",
       "date": "2026-12-01",
@@ -1892,6 +1871,48 @@
           "zone": 2,
           "training_load": 53.853977,
           "decoupling": -2.8049138
+        }
+      ]
+    },
+    {
+      "activity_id": "i222822623",
+      "date": "2026-12-14",
+      "type": "VirtualRide",
+      "name": "Zwift - Easy Ride",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1518,
+          "avg_power": 150,
+          "max_power": 197,
+          "avg_hr": 115,
+          "max_hr": 126,
+          "avg_cadence": 81.517784,
+          "zone": 2,
+          "training_load": 13.690882,
+          "decoupling": -0.031970974
+        }
+      ]
+    },
+    {
+      "activity_id": "i222816596",
+      "date": "2026-12-14",
+      "type": "VirtualRide",
+      "name": "Zwift - Easy Hour",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1750,
+          "avg_power": 146,
+          "max_power": 255,
+          "avg_hr": 114,
+          "max_hr": 131,
+          "avg_cadence": 80.74972,
+          "zone": 2,
+          "training_load": 16.416677,
+          "decoupling": -5.8121643
         }
       ]
     }
