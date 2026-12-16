@@ -1,31 +1,10 @@
 {
-  "generated_at": "2026-12-15T22:09:21.750330",
+  "generated_at": "2026-12-16T02:24:04.348073",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i217164747",
-      "date": "2026-12-01",
-      "type": "VirtualRide",
-      "name": "Aerobic Flow",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 3703,
-          "avg_power": 156,
-          "max_power": 270,
-          "avg_hr": 119,
-          "max_hr": 132,
-          "avg_cadence": 77.12226,
-          "zone": 2,
-          "training_load": 36.980816,
-          "decoupling": 0.90497744
-        }
-      ]
-    },
     {
       "activity_id": "i217602563",
       "date": "2026-12-02",
@@ -1913,6 +1892,101 @@
           "zone": 2,
           "training_load": 16.416677,
           "decoupling": -5.8121643
+        }
+      ]
+    },
+    {
+      "activity_id": "i223344918",
+      "date": "2026-12-15",
+      "type": "VirtualRide",
+      "name": "Zwift - Pure Strength #1",
+      "interval_summary": [
+        "1x 9m58s 215w",
+        "1x 8m41s 202w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1296,
+          "avg_power": 161,
+          "max_power": 276,
+          "avg_hr": 120,
+          "max_hr": 135,
+          "avg_cadence": 79.987656,
+          "zone": 2,
+          "training_load": 14.468694,
+          "decoupling": 2.7329335
+        },
+        {
+          "type": "WORK",
+          "label": "598s@215w68rpm",
+          "duration_secs": 598,
+          "avg_power": 215,
+          "max_power": 266,
+          "avg_hr": 137,
+          "max_hr": 143,
+          "avg_cadence": 68.232445,
+          "zone": 3,
+          "training_load": 10.832644,
+          "decoupling": 3.5464702
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1096,
+          "avg_power": 158,
+          "max_power": 280,
+          "avg_hr": 125,
+          "max_hr": 140,
+          "avg_cadence": 77.255745,
+          "zone": 2,
+          "training_load": 11.771909,
+          "decoupling": -0.4109417
+        },
+        {
+          "type": "WORK",
+          "label": "521s@202w68rpm",
+          "duration_secs": 521,
+          "avg_power": 202,
+          "max_power": 260,
+          "avg_hr": 133,
+          "max_hr": 143,
+          "avg_cadence": 67.99616,
+          "zone": 3,
+          "training_load": 8.325984,
+          "decoupling": 5.422661
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 286,
+          "avg_power": 158,
+          "max_power": 237,
+          "avg_hr": 126,
+          "max_hr": 137,
+          "avg_cadence": 77.003494,
+          "zone": 2,
+          "training_load": 3.2310612,
+          "decoupling": 10.949914
+        }
+      ]
+    },
+    {
+      "activity_id": "i223330650",
+      "date": "2026-12-15",
+      "type": "VirtualRide",
+      "name": "Zwift - Twelve Spikes",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3625,
+          "avg_power": 179,
+          "max_power": 321,
+          "avg_hr": 130,
+          "max_hr": 148,
+          "avg_cadence": 82.03007,
+          "zone": 2,
+          "training_load": 52.280632,
+          "decoupling": 2.5928767
         }
       ]
     }
