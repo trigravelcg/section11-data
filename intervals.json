@@ -1,52 +1,10 @@
 {
-  "generated_at": "2026-12-16T19:43:42.676209",
+  "generated_at": "2026-12-17T01:05:34.719986",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i217602563",
-      "date": "2026-12-02",
-      "type": "VirtualRide",
-      "name": "Zwift - Active Recovery",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 753,
-          "avg_power": 136,
-          "max_power": 179,
-          "avg_hr": 108,
-          "max_hr": 114,
-          "avg_cadence": 80.85259,
-          "zone": 1,
-          "training_load": 5.9215984,
-          "decoupling": 4.589615
-        }
-      ]
-    },
-    {
-      "activity_id": "i217598298",
-      "date": "2026-12-02",
-      "type": "VirtualRide",
-      "name": "Zwift - 45 minute Active Recovery",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 2816,
-          "avg_power": 136,
-          "max_power": 191,
-          "avg_hr": 110,
-          "max_hr": 119,
-          "avg_cadence": 82.0916,
-          "zone": 1,
-          "training_load": 21.382381,
-          "decoupling": 3.2043462
-        }
-      ]
-    },
     {
       "activity_id": "i218020061",
       "date": "2026-12-03",
@@ -1987,6 +1945,48 @@
           "zone": 2,
           "training_load": 52.280632,
           "decoupling": 2.5928767
+        }
+      ]
+    },
+    {
+      "activity_id": "i223748893",
+      "date": "2026-12-16",
+      "type": "VirtualRide",
+      "name": "Zwift - Easy Recovery",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1639,
+          "avg_power": 138,
+          "max_power": 210,
+          "avg_hr": 111,
+          "max_hr": 116,
+          "avg_cadence": 82.78462,
+          "zone": 1,
+          "training_load": 12.526054,
+          "decoupling": 0.97547966
+        }
+      ]
+    },
+    {
+      "activity_id": "i223745274",
+      "date": "2026-12-16",
+      "type": "VirtualRide",
+      "name": "Zwift - Easy Recovery",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1390,
+          "avg_power": 134,
+          "max_power": 228,
+          "avg_hr": 109,
+          "max_hr": 116,
+          "avg_cadence": 81.659,
+          "zone": 1,
+          "training_load": 10.162155,
+          "decoupling": 0.42598864
         }
       ]
     }
