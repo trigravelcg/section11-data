@@ -1,58 +1,10 @@
 {
-  "generated_at": "2026-12-18T22:44:08.614648",
+  "generated_at": "2026-12-19T00:35:36.358387",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i218427957",
-      "date": "2026-12-04",
-      "type": "VirtualRide",
-      "name": "Zwift - Zone 2 #2",
-      "interval_summary": [
-        "1x 4m57s 225w"
-      ],
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1026,
-          "avg_power": 162,
-          "max_power": 388,
-          "avg_hr": 118,
-          "max_hr": 136,
-          "avg_cadence": 83.9425,
-          "zone": 2,
-          "training_load": 11.59115,
-          "decoupling": -1.6849605
-        },
-        {
-          "type": "WORK",
-          "label": "297s@225w71rpm",
-          "duration_secs": 297,
-          "avg_power": 225,
-          "max_power": 276,
-          "avg_hr": 138,
-          "max_hr": 145,
-          "avg_cadence": 71.111115,
-          "zone": 3,
-          "training_load": 5.8421397,
-          "decoupling": 5.4761205
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 2291,
-          "avg_power": 171,
-          "max_power": 332,
-          "avg_hr": 128,
-          "max_hr": 144,
-          "avg_cadence": 83.5526,
-          "zone": 2,
-          "training_load": 28.058638,
-          "decoupling": 2.9022431
-        }
-      ]
-    },
     {
       "activity_id": "i218795662",
       "date": "2026-12-05",
@@ -2036,6 +1988,117 @@
           "zone": 1,
           "training_load": 0.50139475,
           "decoupling": 100.0
+        }
+      ]
+    },
+    {
+      "activity_id": "i224670268",
+      "date": "2026-12-18",
+      "type": "VirtualRide",
+      "name": "Zwift - Hilly Route in Watopia",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1390,
+          "avg_power": 170,
+          "max_power": 334,
+          "avg_hr": 126,
+          "max_hr": 148,
+          "avg_cadence": 78.805756,
+          "zone": 2,
+          "training_load": 17.801353,
+          "decoupling": 9.257092
+        }
+      ]
+    },
+    {
+      "activity_id": "i224666263",
+      "date": "2026-12-18",
+      "type": "VirtualRide",
+      "name": "Zwift - Three Village Loop in Makuri Islands",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1325,
+          "avg_power": 177,
+          "max_power": 236,
+          "avg_hr": 131,
+          "max_hr": 137,
+          "avg_cadence": 80.81057,
+          "zone": 2,
+          "training_load": 16.942684,
+          "decoupling": 2.556633
+        }
+      ]
+    },
+    {
+      "activity_id": "i224663287",
+      "date": "2026-12-18",
+      "type": "VirtualRide",
+      "name": "Zwift - Beach Island Loop in Watopia",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1538,
+          "avg_power": 179,
+          "max_power": 275,
+          "avg_hr": 132,
+          "max_hr": 139,
+          "avg_cadence": 80.3433,
+          "zone": 2,
+          "training_load": 20.373436,
+          "decoupling": 2.7704499
+        }
+      ]
+    },
+    {
+      "activity_id": "i224659410",
+      "date": "2026-12-18",
+      "type": "VirtualRide",
+      "name": "Zwift - Lutece Express in Paris",
+      "interval_summary": [
+        "1x 4m21s 201w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 735,
+          "avg_power": 171,
+          "max_power": 294,
+          "avg_hr": 125,
+          "max_hr": 136,
+          "avg_cadence": 84.06802,
+          "zone": 2,
+          "training_load": 8.802207,
+          "decoupling": -5.48446
+        },
+        {
+          "type": "WORK",
+          "label": "261s@201w85rpm",
+          "duration_secs": 261,
+          "avg_power": 201,
+          "max_power": 259,
+          "avg_hr": 138,
+          "max_hr": 142,
+          "avg_cadence": 85.39081,
+          "zone": 3,
+          "training_load": 4.1295834,
+          "decoupling": 3.5826418
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 213,
+          "avg_power": 173,
+          "max_power": 233,
+          "avg_hr": 132,
+          "max_hr": 140,
+          "avg_cadence": 78.18779,
+          "zone": 2,
+          "training_load": 2.7907963,
+          "decoupling": 12.375374
         }
       ]
     }
