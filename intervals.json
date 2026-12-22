@@ -1,31 +1,10 @@
 {
-  "generated_at": "2026-12-21T21:50:29.295579",
+  "generated_at": "2026-12-22T02:57:20.458845",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i219729652",
-      "date": "2026-12-07",
-      "type": "VirtualRide",
-      "name": "Zwift - Fast pedaling",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 3618,
-          "avg_power": 161,
-          "max_power": 325,
-          "avg_hr": 120,
-          "max_hr": 137,
-          "avg_cadence": 84.62769,
-          "zone": 2,
-          "training_load": 43.791534,
-          "decoupling": 0.37818372
-        }
-      ]
-    },
     {
       "activity_id": "i220183075",
       "date": "2026-12-08",
