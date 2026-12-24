@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:16:48.994233",
+  "generated_at": "2026-12-24T17:54:22.388864",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -2996,6 +2996,75 @@
           "zone": 2,
           "training_load": 14.51298,
           "decoupling": -2.1052644
+        }
+      ]
+    },
+    {
+      "activity_id": "i227392554",
+      "date": "2026-12-24",
+      "type": "VirtualRide",
+      "name": "Zwift - Volcano Flat in Watopia",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2704,
+          "avg_power": 163,
+          "max_power": 336,
+          "avg_hr": 122,
+          "max_hr": 141,
+          "avg_cadence": 74.70266,
+          "zone": 2,
+          "training_load": 32.0114,
+          "decoupling": 15.856523
+        }
+      ]
+    },
+    {
+      "activity_id": "i227372191",
+      "date": "2026-12-24",
+      "type": "VirtualRide",
+      "name": "Zwift - Two Village Loop in Makuri Islands",
+      "interval_summary": [
+        "1x 4m10s 212w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 755,
+          "avg_power": 190,
+          "max_power": 346,
+          "avg_hr": 124,
+          "max_hr": 137,
+          "avg_cadence": 74.11391,
+          "zone": 2,
+          "training_load": 11.124163,
+          "decoupling": 0.057300285
+        },
+        {
+          "type": "WORK",
+          "label": "250s@212w76rpm",
+          "duration_secs": 250,
+          "avg_power": 212,
+          "max_power": 272,
+          "avg_hr": 136,
+          "max_hr": 139,
+          "avg_cadence": 76.332,
+          "zone": 3,
+          "training_load": 4.3609824,
+          "decoupling": 2.6183088
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 399,
+          "avg_power": 184,
+          "max_power": 409,
+          "avg_hr": 133,
+          "max_hr": 140,
+          "avg_cadence": 76.59148,
+          "zone": 2,
+          "training_load": 5.818099,
+          "decoupling": 4.612727
         }
       ]
     }
