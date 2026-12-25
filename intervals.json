@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:47:44.225477",
+  "generated_at": "2026-12-25T20:20:10.475699",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -3044,6 +3044,27 @@
           "zone": 2,
           "training_load": 5.818099,
           "decoupling": 4.612727
+        }
+      ]
+    },
+    {
+      "activity_id": "i227763662",
+      "date": "2026-12-25",
+      "type": "VirtualRide",
+      "name": "Zwift - Group Ride: (Rubber-Banded) Festive 500 Ride with James' Friends! (D)",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1514,
+          "avg_power": 163,
+          "max_power": 280,
+          "avg_hr": 120,
+          "max_hr": 141,
+          "avg_cadence": 81.642006,
+          "zone": 2,
+          "training_load": 16.902472,
+          "decoupling": 3.0980475
         }
       ]
     }
