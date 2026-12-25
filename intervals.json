@@ -1,31 +1,10 @@
 {
-  "generated_at": "2026-12-24T20:45:07.971299",
+  "generated_at": "2026-12-25T00:50:23.920241",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i221072797",
-      "date": "2026-12-10",
-      "type": "VirtualRide",
-      "name": "Zwift - 90-Minute Gravel Roller ",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 5532,
-          "avg_power": 179,
-          "max_power": 260,
-          "avg_hr": 129,
-          "max_hr": 142,
-          "avg_cadence": 74.913345,
-          "zone": 2,
-          "training_load": 72.53897,
-          "decoupling": 3.5510194
-        }
-      ]
-    },
     {
       "activity_id": "i221517147",
       "date": "2026-12-11",
