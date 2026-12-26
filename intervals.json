@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:45:23.768788",
+  "generated_at": "2026-12-26T17:58:46.003055",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -2892,6 +2892,80 @@
           "zone": 2,
           "training_load": 16.902472,
           "decoupling": 3.0980475
+        }
+      ]
+    },
+    {
+      "activity_id": "i228110753",
+      "date": "2026-12-26",
+      "type": "Ride",
+      "name": "Los Angeles County Road Cycling",
+      "interval_summary": [
+        "1x 19s 406w",
+        "1x 10s 572w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2452,
+          "avg_power": 151,
+          "max_power": 504,
+          "avg_hr": 127,
+          "max_hr": 152,
+          "avg_cadence": 66.89767,
+          "zone": 2,
+          "training_load": 34.19759,
+          "decoupling": 5.76499
+        },
+        {
+          "type": "WORK",
+          "label": "19s@406w75rpm",
+          "duration_secs": 19,
+          "avg_power": 406,
+          "max_power": 482,
+          "avg_hr": 150,
+          "max_hr": 154,
+          "avg_cadence": 74.57895,
+          "zone": 7,
+          "training_load": 0.6277042,
+          "decoupling": -3.8010833
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 132,
+          "avg_power": 190,
+          "max_power": 524,
+          "avg_hr": 154,
+          "max_hr": 158,
+          "avg_cadence": 74.48485,
+          "zone": 2,
+          "training_load": 3.1340928,
+          "decoupling": -7.9277067
+        },
+        {
+          "type": "WORK",
+          "label": "10s@572w73rpm",
+          "duration_secs": 10,
+          "avg_power": 572,
+          "max_power": 630,
+          "avg_hr": 146,
+          "max_hr": 148,
+          "avg_cadence": 73.3,
+          "zone": 7,
+          "training_load": 0.16623156,
+          "decoupling": -4.8891554
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 6761,
+          "avg_power": 184,
+          "max_power": 454,
+          "avg_hr": 134,
+          "max_hr": 161,
+          "avg_cadence": 70.389626,
+          "zone": 2,
+          "training_load": 114.204445,
+          "decoupling": -6.510428
         }
       ]
     }
