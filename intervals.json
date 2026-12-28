@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:03:56.343250",
+  "generated_at": "2026-12-28T19:14:46.970262",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -2106,6 +2106,27 @@
           "zone": 2,
           "training_load": 57.104507,
           "decoupling": -7.0179014
+        }
+      ]
+    },
+    {
+      "activity_id": "i229052769",
+      "date": "2026-12-28",
+      "type": "GravelRide",
+      "name": "Los Angeles County Gravel/Unpaved Cycling",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 6678,
+          "avg_power": 155,
+          "max_power": 577,
+          "avg_hr": 118,
+          "max_hr": 143,
+          "avg_cadence": 67.69293,
+          "zone": 2,
+          "training_load": 86.28937,
+          "decoupling": 4.0624547
         }
       ]
     }
