@@ -1,52 +1,10 @@
 {
-  "generated_at": "2026-12-28T21:08:42.547653",
+  "generated_at": "2026-12-29T00:58:35.796124",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i222822623",
-      "date": "2026-12-14",
-      "type": "VirtualRide",
-      "name": "Zwift - Easy Ride",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1518,
-          "avg_power": 150,
-          "max_power": 197,
-          "avg_hr": 115,
-          "max_hr": 126,
-          "avg_cadence": 81.517784,
-          "zone": 2,
-          "training_load": 13.690882,
-          "decoupling": -0.031970974
-        }
-      ]
-    },
-    {
-      "activity_id": "i222816596",
-      "date": "2026-12-14",
-      "type": "VirtualRide",
-      "name": "Zwift - Easy Hour",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1750,
-          "avg_power": 146,
-          "max_power": 255,
-          "avg_hr": 114,
-          "max_hr": 131,
-          "avg_cadence": 80.74972,
-          "zone": 2,
-          "training_load": 16.416677,
-          "decoupling": -5.8121643
-        }
-      ]
-    },
     {
       "activity_id": "i223344918",
       "date": "2026-12-15",
@@ -2127,6 +2085,67 @@
           "zone": 2,
           "training_load": 86.28937,
           "decoupling": 4.0624547
+        }
+      ]
+    },
+    {
+      "activity_id": "i229164581",
+      "date": "2026-12-28",
+      "type": "Swim",
+      "name": "2250 Recovery Swim: 1650 MS",
+      "interval_summary": [
+        "1x 400y 1:57",
+        "1x 1650y 2:03",
+        "1x 200y 2:05"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "469s@126bpm25rpm",
+          "duration_secs": 469,
+          "avg_hr": 126,
+          "max_hr": 137,
+          "avg_cadence": 25.055437,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 44,
+          "avg_hr": 120,
+          "max_hr": 132,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "2024s@140bpm27rpm",
+          "duration_secs": 2024,
+          "avg_hr": 140,
+          "max_hr": 154,
+          "avg_cadence": 26.503458,
+          "zone": 2
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 35,
+          "avg_hr": 135,
+          "max_hr": 148,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "250s@134bpm26rpm",
+          "duration_secs": 250,
+          "avg_hr": 134,
+          "max_hr": 142,
+          "avg_cadence": 26.308,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 11,
+          "avg_hr": 138,
+          "max_hr": 142,
+          "zone": 2
         }
       ]
     }
