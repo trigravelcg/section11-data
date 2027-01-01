@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:37:57.519086",
+  "generated_at": "2027-01-01T18:39:57.058444",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -2558,6 +2558,75 @@
           "zone": 2,
           "training_load": 28.887424,
           "decoupling": -5.9738684
+        }
+      ]
+    },
+    {
+      "activity_id": "i230994851",
+      "date": "2027-01-01",
+      "type": "VirtualRide",
+      "name": "Zwift - 30 minute Active Recovery",
+      "interval_summary": [
+        "1x 52s 283w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 426,
+          "avg_power": 155,
+          "max_power": 264,
+          "avg_hr": 113,
+          "max_hr": 127,
+          "avg_cadence": 83.58216,
+          "zone": 2,
+          "training_load": 4.2065835,
+          "decoupling": -2.4434974
+        },
+        {
+          "type": "WORK",
+          "label": "52s@283w44rpm",
+          "duration_secs": 52,
+          "avg_power": 283,
+          "max_power": 344,
+          "avg_hr": 127,
+          "max_hr": 139,
+          "avg_cadence": 43.78846,
+          "zone": 5,
+          "training_load": 1.4119252,
+          "decoupling": 13.902663
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1563,
+          "avg_power": 139,
+          "max_power": 386,
+          "avg_hr": 115,
+          "max_hr": 141,
+          "avg_cadence": 83.029434,
+          "zone": 1,
+          "training_load": 13.910645,
+          "decoupling": 6.260126
+        }
+      ]
+    },
+    {
+      "activity_id": "i230970527",
+      "date": "2027-01-01",
+      "type": "VirtualRide",
+      "name": "Zwift - High Cadence Drills",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3632,
+          "avg_power": 141,
+          "max_power": 238,
+          "avg_hr": 120,
+          "max_hr": 139,
+          "avg_cadence": 90.32874,
+          "zone": 1,
+          "training_load": 31.044613,
+          "decoupling": 0.76964927
         }
       ]
     }
